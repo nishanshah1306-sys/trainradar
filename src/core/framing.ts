@@ -1,11 +1,12 @@
 import type { Point } from './catalog.ts'
 
-// Bounds of the published India outline, including the islands.
+// Initial view bounds for the Mumbai suburban network, including the
+// Western, Central, Harbour, Trans-Harbour and Uran corridors.
 // MapLibre uses a 512 px world at zoom zero and Mercator vertical distances.
-const west = 68.1775,
-  east = 97.4129,
-  south = 6.7528,
-  north = 37.0881
+const west = 72.55,
+  east = 74.05,
+  south = 18.45,
+  north = 20.25
 const radians = Math.PI / 180
 const latitude = (value: number) => Math.asinh(Math.tan(value * radians)) / radians
 const top = latitude(north),
